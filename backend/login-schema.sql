@@ -1,0 +1,1 @@
+create table if not exists public.bisaa_login_throttle (id boolean primary key default true check (id), window_start timestamptz not null default now(), attempts integer not null default 0 check (attempts between 0 and 9));
